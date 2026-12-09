@@ -1,0 +1,8 @@
+6af716606febfd2d5237e16d0fe98a43ce075fb8b9fac32fdf9a1836162d0a2b  source-overlay/assets/xboxfive-dashboard.png
+6af716606febfd2d5237e16d0fe98a43ce075fb8b9fac32fdf9a1836162d0a2b  source-overlay/data/xboxfive-dashboard.png
+6af716606febfd2d5237e16d0fe98a43ce075fb8b9fac32fdf9a1836162d0a2b  source-overlay/sce_sys/pic1.png
+05704f403dcbc4984362bacc1cd1ee0502af013f2a41def4a3f6f1ee63814ddc  source-overlay/ui/ps4/ps4-frontend.h
+b9443d9a7767a888674a678e43ea4fe326830079fcda6be7b038472c2039d7fd  source-overlay/ui/ps4/ps4-hud.cc
+aecc2c062f127025a0c000ee21a20c325cf446542820e6250c0f7671cd40814a  source-overlay/ui/ps4/ps4-launcher.cc
+1eab8bf872d3766e6b7ca7f9b387ad439e65ef29163d98fc458c332a640e1a10  source-overlay/ui/ps4/ps4-pad.c
+55ad3cbcf70602ac96884e049aca107427c44c4b510cd868de929b2d2b398ddc  source-overlay/ui/ps4/xemu-ps4.c

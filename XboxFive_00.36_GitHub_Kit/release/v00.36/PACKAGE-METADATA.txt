@@ -1,0 +1,26 @@
+XboxFive 00.36 — verified package metadata
+
+Filename:
+IV0000-BREW00112_00-XBFIVEEMU0000011.pkg
+
+TITLE_ID: BREW00112
+VERSION: 00.36
+LABEL: XBFIVEEMU0000011
+CONTENT_ID: IV0000-BREW00112_00-XBFIVEEMU0000011
+Reported size: 47 MB (ls -lh)
+
+PKG SHA-256:
+2a66ca0c11a9476ee56673c99bc227ee3747129c727be0879cbc28d817de269f
+
+EBOOT SHA-256:
+6493566c6633be27b59b6e6ce58deb80d00f9328c3c57646d47b9cc8e7c733cf
+
+EBOOT size: 43,946,320 bytes
+Build log (WSL):
+/home/daynamo/xemups4-build-xboxfive/logs/bios-scanner-fix-0036-20261209-000924.log
+
+The build transcript reported:
+XBOXFIVE_0036_BIOS_SCANNER_BUILD_AND_PACKAGE=SUCCESS
+WSL_WINDOWS_IDENTICAL=OK
+
+The PKG binary is not contained in this source kit. Use tools/COPY_PKG_00.36_TO_RELEASE.ps1 on the Windows computer where it was built. The script verifies the exact SHA-256 above before copying it.
